@@ -44,7 +44,7 @@
 O **Gerenciador de Áudio** é o software definitivo para os jogadores de **American Truck Simulator (ATS)** e **Euro Truck Simulator 2 (ETS-2)** que buscam realismo sonoro máximo. Com interface gráfica moderna, motor de alta performance e suporte nativo global, ele permite gerenciar sons de motores, instalar plugins FMOD e equalizar volumes com segurança e praticidade.
 
 ### ✨ Principais Recursos
-- 🌐 **Globalização Total (31 Idiomas Steam):** Internacionalização completa com suporte nativo a 31 idiomas oficiais da plataforma Steam, incluindo seletor dinâmico com bandeiras e tradução instantânea de todas as telas.
+- 🌐 **Globalização Total (35 Idiomas Steam):** Internacionalização completa com suporte nativo a 35 idiomas oficiais da plataforma Steam, incluindo seletor dinâmico com bandeiras e tradução instantânea de todas as telas.
 - 📦 **Instalador Oficial Windows:** Novo instalador executável profissional com assistente moderno, criação automática de atalhos (Desktop / Menu Iniciar), desinstalador limpo no Painel de Controle e preservação total de configurações nas atualizações.
 - 🚚 **Suporte a Múltiplos Jogos:** Funciona perfeitamente com American Truck Simulator e Euro Truck Simulator 2. A troca de jogos é feita em um único clique!
 - 🎛️ **Controle Total de Áudio & FMOD:** Selecione sons gravados de motores reais, ouça prévias sonoras ao vivo no player embutido e ajuste volumes de motor, escapamento, freio motor e cabine sem mexer em arquivos de texto.
@@ -60,7 +60,7 @@ O **Gerenciador de Áudio** é o software definitivo para os jogadores de **Amer
 The **Audio Manager** is the definitive software for **American Truck Simulator (ATS)** and **Euro Truck Simulator 2 (ETS-2)** players seeking the ultimate acoustic realism. Featuring a modern graphical interface, high-performance engine, and full global support, it allows you to effortlessly manage engine sounds, install FMOD plugins, and fine-tune volumes safely and quickly.
 
 ### ✨ Key Features
-- 🌐 **Full Globalization (31 Steam Languages):** Complete internationalization with native support for 31 official Steam languages, dynamic flag selector, and real-time translation across all modules and devlogs.
+- 🌐 **Full Globalization (35 Steam Languages):** Complete internationalization with native support for 35 official Steam languages, dynamic flag selector, and real-time translation across all modules and devlogs.
 - 📦 **Official Windows Installer:** Brand new professional setup wizard with automatic shortcut creation (Desktop / Start Menu), clean Control Panel uninstaller, and complete settings preservation across updates.
 - 🚚 **Multi-Game Support:** Seamless 1-click switching between American Truck Simulator and Euro Truck Simulator 2.
 - 🎛️ **Total Audio & FMOD Control:** Select sounds recorded from real engines, listen to live previews with the built-in player, and adjust engine, exhaust, turbo, Jake brake, and interior volumes without manual config editing.
