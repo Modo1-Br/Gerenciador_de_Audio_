@@ -4,22 +4,27 @@ LICENÇA DE SOFTWARE PROPRIETÁRIO - TODOS OS DIREITOS RESERVADOS
 Copyright (c) 2026 Modo1.Apps. Todos os direitos reservados.
 
 AVISO LEGAL:
-Este software ("Gerenciador de Motores ETS-2") é de código fechado e propriedade exclusiva da "Modo1.Apps".
+Este software ("Gerenciador de Áudio (ETS-2/ATS)") é de código fechado e propriedade exclusiva da "Modo1.Apps".
 
 1. RESTRIÇÕES DE USO
 É expressamente PROIBIDO:
 - Copiar, distribuir, republicar ou compartilhar este software sem autorização prévia.
 - Modificar, adaptar, traduzir ou criar obras derivadas baseadas neste software.
 - Descompilar, fazer engenharia reversa, desmontar ou tentar extrair o código-fonte deste software.
-- Burlar, remover ou adulterar os sistemas de segurança, telemetria (Anti-Cheat) e validação de HWID integrados.
+- Burlar, remover ou adulterar os sistemas de segurança, telemetria (Anti-Cheat / Anti-AFK), vínculo de integridade do plugin e validação de HWID integrados.
+- Manipular artificialmente o contador de horas de jogo ou utilizar contas/identificadores falsos para obter vantagem indevida no Hall da Fama oficial.
 - Utilizar o software para fins comerciais sem licenciamento apropriado.
 
-2. COMPONENTES DE TERCEIROS
-Este software atua como uma interface gráfica independente e utiliza internamente o "ts-fmod-plugin", que é regido pela Licença MIT (Copyright (c) 2020 dariowouters). Os direitos do plugin FMOD pertencem ao seu respectivo criador. A licença MIT aplica-se EXCLUSIVAMENTE ao plugin de terceiros, e NÃO ao código-fonte, interface, banco de dados ou binários do "Gerenciador de Motores ETS-2".
+2. COMPONENTES DE TERCEIROS E CONTEÚDO SONORO
+Este software atua como uma interface gráfica (GUI) independente para Euro Truck Simulator 2 (ETS-2) e American Truck Simulator (ATS) e utiliza internamente o "ts-fmod-plugin", que é regido pela Licença MIT (Copyright (c) 2020 dariowouters). Os direitos do plugin FMOD pertencem ao seu respectivo criador. A licença MIT aplica-se EXCLUSIVAMENTE ao plugin de terceiros, e NÃO ao código-fonte, interface, banco de dados, sistema de telemetria ou binários do "Gerenciador de Áudio (ETS-2/ATS)".
+Os pacotes de áudio disponibilizados na biblioteca são compilados da comunidade de simulação; caso você seja o autor de algum arquivo sonoro e deseje atribuição de créditos ou remoção, entre em contato pelo suporte oficial em https://meus-softwares-web.vercel.app/.
 
-3. ISENÇÃO DE RESPONSABILIDADE
-Este software é fornecido "no estado em que se encontra", sem garantias de qualquer tipo. Os criadores não se responsabilizam por quaisquer danos, banimentos em plataformas online, perda de dados ou problemas no sistema decorrentes do uso ou da incapacidade de usar este software.
-O pleno funcionamento deste software depende do "ts-fmod-plugin". Caso atualizações do jogo ("Euro Truck Simulator 2") inutilizem este plugin de terceiros, o criador deste Gerenciador não tem a obrigação legal de prover correções, atualizações ou reembolsos pelas licenças da interface gráfica (GUI).
+3. TELEMETRIA E CONEXÃO EM NUVEM
+Para validação de integridade, atualizações obrigatórias e participação no Hall da Fama oficial da comunidade, o software sincroniza dados técnicos básicos (identificador de hardware/HWID, país, versão instalada, status online e horas de simulação no ETS-2/ATS). Nenhum dado pessoal sensível é coletado sem consentimento do usuário.
+
+4. ISENÇÃO DE RESPONSABILIDADE
+Este software é fornecido "no estado em que se encontra", sem garantias de qualquer tipo. Os criadores não se responsabilizam por quaisquer danos, banimentos em plataformas online (como TruckersMP), perda de dados ou problemas no sistema decorrentes do uso ou da incapacidade de usar este software.
+O pleno funcionamento deste software depende do "ts-fmod-plugin" e da compatibilidade com os simuladores "Euro Truck Simulator 2 (ETS-2)" e "American Truck Simulator (ATS)". Caso atualizações dos jogos inutilizem este plugin de terceiros, o criador deste Gerenciador não tem a obrigação legal de prover correções, atualizações ou reembolsos pelas licenças da interface gráfica (GUI).
 
 =============================================================================
 
@@ -28,19 +33,24 @@ PROPRIETARY SOFTWARE LICENSE - ALL RIGHTS RESERVED
 Copyright (c) 2026 Modo1.Apps. All rights reserved.
 
 LEGAL NOTICE:
-This software ("ETS-2 Engine Manager") is closed-source and the exclusive property of "Modo1.Apps".
+This software ("Audio Manager (ETS-2/ATS)") is closed-source and the exclusive property of "Modo1.Apps".
 
 1. USE RESTRICTIONS
 It is expressly FORBIDDEN to:
 - Copy, distribute, republish, or share this software without prior authorization.
 - Modify, adapt, translate, or create derivative works based on this software.
 - Decompile, reverse engineer, disassemble, or attempt to extract the source code of this software.
-- Bypass, remove, or tamper with the integrated security systems, telemetry (Anti-Cheat), and HWID validation.
+- Bypass, remove, or tamper with the integrated security systems, telemetry (Anti-Cheat / Anti-AFK), plugin integrity lock, and HWID validation.
+- Artificially manipulate playtime counters or use fake identifiers to gain unfair advantage in the official Hall of Fame leaderboard.
 - Use the software for commercial purposes without proper licensing.
 
-2. THIRD-PARTY COMPONENTS
-This software acts as an independent graphical interface and internally utilizes the "ts-fmod-plugin", which is governed by the MIT License (Copyright (c) 2020 dariowouters). The rights to the FMOD plugin belong to its respective creator. The MIT license applies EXCLUSIVELY to the third-party plugin, and NOT to the source code, interface, database, or binaries of the "ETS-2 Engine Manager".
+2. THIRD-PARTY COMPONENTS & AUDIO CONTENT
+This software acts as an independent graphical user interface (GUI) for Euro Truck Simulator 2 (ETS-2) and American Truck Simulator (ATS) and internally utilizes the "ts-fmod-plugin", which is governed by the MIT License (Copyright (c) 2020 dariowouters). The rights to the FMOD plugin belong to its respective creator. The MIT license applies EXCLUSIVELY to the third-party plugin, and NOT to the source code, interface, database, telemetry system, or binaries of the "Audio Manager (ETS-2/ATS)".
+Audio packs included in the library are compiled from the simulation community; if you are the author of any sound file and wish to request credit attribution or removal, please contact official support at https://meus-softwares-web.vercel.app/.
 
-3. DISCLAIMER OF LIABILITY
-This software is provided "as is", without warranties of any kind. The creators are not liable for any damages, bans on online platforms, data loss, or system issues arising from the use or inability to use this software.
-The full functionality of this software relies on the "ts-fmod-plugin". If game updates ("Euro Truck Simulator 2") render this third-party plugin unusable, the creator of this Manager has no legal obligation to provide fixes, updates, or refunds for the graphical interface (GUI) licenses.
+3. TELEMETRY & CLOUD CONNECTION
+For integrity validation, mandatory updates, and participation in the official community Hall of Fame, the software synchronizes basic technical data (hardware identifier/HWID, country, installed version, online status, and ETS-2/ATS simulation hours). No sensitive personal data is collected without user consent.
+
+4. DISCLAIMER OF LIABILITY
+This software is provided "as is", without warranties of any kind. The creators are not liable for any damages, bans on online platforms (such as TruckersMP), data loss, or system issues arising from the use or inability to use this software.
+The full functionality of this software relies on the "ts-fmod-plugin" and compatibility with "Euro Truck Simulator 2 (ETS-2)" and "American Truck Simulator (ATS)". If game updates render this third-party plugin unusable, the creator of this Manager has no legal obligation to provide fixes, updates, or refunds for the graphical interface (GUI) licenses.
