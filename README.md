@@ -41,7 +41,7 @@
 
 ## 🇧🇷 Sobre o Projeto (About in Portuguese)
 
-O **Gerenciador de Áudio** é o software definitivo para os jogadores de **American Truck Simulator (ATS)** e **Euro Truck Simulator 2 (ETS-2)** que buscam realismo sonoro máximo. Com interface gráfica moderna, motor de alta performance e suporte nativo global, ele permite gerenciar sons de motores, instalar plugins FMOD e equalizar volumes com segurança e praticidade.
+O **Gerenciador de Áudio** é o software definitivo para os jogadores de **Euro Truck Simulator 2 (ETS-2)** e **American Truck Simulator (ATS)** que buscam realismo sonoro máximo. Com interface gráfica moderna, motor de alta performance e suporte nativo global, ele permite gerenciar sons de motores, instalar plugins FMOD e equalizar volumes com segurança e praticidade.
 
 ### ✨ Principais Recursos
 - 🌐 **Globalização Total (35 Idiomas Steam):** Internacionalização completa com suporte nativo a 35 idiomas oficiais da plataforma Steam, incluindo seletor dinâmico com bandeiras e tradução instantânea de todas as telas.
@@ -57,7 +57,7 @@ O **Gerenciador de Áudio** é o software definitivo para os jogadores de **Amer
 
 ## 🇺🇸 About the Project (About in English)
 
-The **Audio Manager** is the definitive software for **American Truck Simulator (ATS)** and **Euro Truck Simulator 2 (ETS-2)** players seeking the ultimate acoustic realism. Featuring a modern graphical interface, high-performance engine, and full global support, it allows you to effortlessly manage engine sounds, install FMOD plugins, and fine-tune volumes safely and quickly.
+The **Audio Manager** is the definitive software for **Euro Truck Simulator 2 (ETS-2)** and **American Truck Simulator (ATS)** players seeking the ultimate acoustic realism. Featuring a modern graphical interface, high-performance engine, and full global support, it allows you to effortlessly manage engine sounds, install FMOD plugins, and fine-tune volumes safely and quickly.
 
 ### ✨ Key Features
 - 🌐 **Full Globalization (35 Steam Languages):** Complete internationalization with native support for 35 official Steam languages, dynamic flag selector, and real-time translation across all modules and devlogs.
