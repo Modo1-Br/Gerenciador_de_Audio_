@@ -1,7 +1,7 @@
 <div align="center">
-  <h1>🚚 Gerenciador de Áudio (ATS / ETS-2)</h1>
-  <p>Uma ferramenta completa e global para gerenciar sons de motores e volumes FMOD no American Truck Simulator e Euro Truck Simulator 2.</p>
-  <p><i>A complete, global tool to manage engine sounds and FMOD volumes in American Truck Simulator and Euro Truck Simulator 2.</i></p>
+  <h1>🚚 Gerenciador de Áudio (ETS-2/ATS)</h1>
+  <p>Uma ferramenta completa e global para gerenciar sons de motores e volumes FMOD no Euro Truck Simulator 2 e American Truck Simulator.</p>
+  <p><i>A complete, global tool to manage engine sounds and FMOD volumes in Euro Truck Simulator 2 and American Truck Simulator.</i></p>
 
   <a href="https://meus-softwares-web.vercel.app/" target="_blank"><img src="https://img.shields.io/badge/SITE_OFICIAL_MODO1.APPS-10b981?style=for-the-badge&logo=vercel&logoColor=white" alt="Site Oficial" /></a>
   <a href="https://virustotal.com/" target="_blank"><img src="https://img.shields.io/badge/VirusTotal-0%2F67%20Limpo-10b981?style=for-the-badge&logo=shield&logoColor=white" alt="VirusTotal 100% Limpo" /></a>
