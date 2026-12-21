@@ -29,6 +29,15 @@
   <a href="https://learn.microsoft.com/en-us/windows/win32/api/" target="_blank"><img src="https://img.shields.io/badge/Windows_API-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="Windows API" /></a>
 </div>
 
+> [!NOTE]
+> **🇧🇷 Aviso Oficial de Mudança de Nome:** O **Gerenciador de Áudio (ETS-2/ATS)** é o nome oficial atual do antigo **Gerenciador Motores**, desenvolvido e mantido pelo mesmo autor original (**Modo1.Apps / `Modo1-Br`**). Trata-se exatamente do mesmo projeto legítimo — o nome foi atualizado para refletir o suporte completo a sons de motores, escapamentos, turbos, áudios customizados (`.bank`) e controle FMOD em tempo real.
+>
+> **🇺🇸 Official Rebrand Notice:** **Gerenciador de Áudio (ETS-2/ATS)** is the current official name of the software formerly known as **Gerenciador Motores**, developed and maintained by the same original author (**Modo1.Apps / `Modo1-Br`**). It is the exact same legitimate project, renamed to reflect its full FMOD audio, custom `.bank` sound packs, and real-time volume management capabilities.
+>
+> - 🌐 **Site Oficial / Official Website:** https://meus-softwares-web.vercel.app/
+> - 📦 **Repositório Oficial / Official Repository:** https://github.com/Modo1-Br/Gerenciador_de_Audio_
+> - 💬 **Discord Oficial / Official Discord:** https://discord.gg/y8xDm7F4Zt
+
 <br>
 
 <div align="center">
@@ -47,7 +56,7 @@
 
 ## 🇧🇷 Sobre o Projeto (About in Portuguese)
 
-O **Gerenciador de Áudio (ETS-2/ATS)** é o software definitivo da **Modo1.Apps** para jogadores de **Euro Truck Simulator 2 (ETS-2)** e **American Truck Simulator (ATS)** que buscam realismo sonoro máximo. Com interface gráfica moderna, motor de alta performance e suporte nativo global, ele permite gerenciar sons de motores, instalar o plugin FMOD e equalizar volumes em tempo real com praticidade e segurança.
+O **Gerenciador de Áudio (ETS-2/ATS)** *(anteriormente conhecido como **Gerenciador Motores**)* é o software oficial da **Modo1.Apps (`Modo1-Br`)** para jogadores de **Euro Truck Simulator 2 (ETS-2)** e **American Truck Simulator (ATS)** que buscam realismo sonoro máximo. Com interface gráfica moderna, motor de alta performance e suporte nativo global, ele permite gerenciar sons de motores, importar áudios customizados (`.bank` + `.bank.guids`), instalar o plugin FMOD e equalizar volumes em tempo real com praticidade e segurança.
 
 ### ✨ Principais Recursos
 - ⚡ **Troca Instantânea de Áudio & Volumes em Tempo Real (Hot-Reload):** Troque o ronco do motor e ajuste os volumes FMOD (Motor, Escapamento, Turbo, Freio Motor e Cabine) com o jogo aberto — aplicado automaticamente em ~0,5s sem precisar reiniciar o simulador nem digitar `sdk reload` no console!
@@ -64,7 +73,7 @@ O **Gerenciador de Áudio (ETS-2/ATS)** é o software definitivo da **Modo1.Apps
 
 ## 🇺🇸 About the Project (About in English)
 
-The **Audio Manager (ETS-2/ATS)** is the definitive software by **Modo1.Apps** for **Euro Truck Simulator 2 (ETS-2)** and **American Truck Simulator (ATS)** players seeking maximum acoustic realism. Featuring a modern graphical interface, high-performance engine, and global language support, it lets you manage engine sounds, install the FMOD plugin, and tune volumes live with ease and security.
+The **Audio Manager / Gerenciador de Áudio (ETS-2/ATS)** *(formerly known as **Gerenciador Motores**)* is the official software by **Modo1.Apps (`Modo1-Br`)** for **Euro Truck Simulator 2 (ETS-2)** and **American Truck Simulator (ATS)** players seeking maximum acoustic realism. Featuring a modern graphical interface, high-performance engine, and global language support, it lets you manage engine sounds, import custom `.bank` + `.bank.guids` sound files, install the FMOD plugin, and tune volumes live with ease and security.
 
 ### ✨ Key Features
 - ⚡ **Instant Live Audio & Volume Hot-Reload (No `sdk reload` Needed):** Switch engine sounds and adjust FMOD volumes (Engine, Exhaust, Turbo, Engine Brake, Interior) while driving — applied live in ~0.5s without restarting the game or typing console commands!
@@ -88,5 +97,6 @@ O **Gerenciador de Áudio (ETS-2/ATS)** atua como uma interface visual (GUI) ava
 The **Audio Manager (ETS-2/ATS)** acts as an advanced, independent graphical user interface (GUI) to simplify installation, configuration, and real-time usage of his plugin.*
 
 - **Plugin Repository:** [dariowouters/ts-fmod-plugin](https://github.com/dariowouters/ts-fmod-plugin/releases)
-- **Official Website:** [Modo1.Apps](https://meus-softwares-web.vercel.app/)
+- **Official Website:** [Modo1.Apps (`meus-softwares-web.vercel.app`)](https://meus-softwares-web.vercel.app/)
+- **Official GitHub Repository:** [Modo1-Br/Gerenciador_de_Audio_](https://github.com/Modo1-Br/Gerenciador_de_Audio_)
 - **Community Discord:** [discord.gg/y8xDm7F4Zt](https://discord.gg/y8xDm7F4Zt)
