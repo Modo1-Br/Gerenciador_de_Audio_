@@ -25,7 +25,7 @@
   <p>
     <a href="https://meus-softwares-web.vercel.app/" target="_blank"><img src="assets/btn_site.svg" alt="Site Oficial Modo1.Apps" height="48" /></a>&nbsp;
     <a href="https://meus-softwares-web.vercel.app/#ranking-section" target="_blank"><img src="assets/btn_ranking.svg" alt="Hall da Fama - Ranking Online" height="48" /></a>&nbsp;
-    <a href="[https://www.virustotal.com/](https://www.virustotal.com/gui/file/75fb8f98cd1678350c1e699c9224821a44747747b0e9f95aac24a45b769d7b26?nocache=1)" target="_blank"><img src="assets/btn_virustotal.svg" alt="VirusTotal 0/65+ Limpo" height="48" /></a>&nbsp;
+    <a href="https://www.virustotal.com/gui/file/75fb8f98cd1678350c1e699c9224821a44747747b0e9f95aac24a45b769d7b26?nocache=1" target="_blank"><img src="assets/btn_virustotal.svg" alt="VirusTotal 0/65+ Limpo" height="48" /></a>&nbsp;
     <a href="https://discord.gg/y8xDm7F4Zt" target="_blank"><img src="assets/btn_discord.svg" alt="Comunidade Oficial Discord" height="48" /></a>
   </p>
 
