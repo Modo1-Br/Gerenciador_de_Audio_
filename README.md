@@ -1,5 +1,5 @@
 <div align="center">
-  <a href="https://meus-softwares-web.vercel.app/" target="_blank">
+  <a>
     <img src="assets/logo_modo1.png" alt="Modo1.Apps Oficial" width="96" />
   </a>
 
@@ -25,13 +25,13 @@
   <p>
     <a href="https://meus-softwares-web.vercel.app/" target="_blank"><img src="assets/btn_site.svg" alt="Site Oficial Modo1.Apps" height="48" /></a>&nbsp;
     <a href="https://meus-softwares-web.vercel.app/#ranking-section" target="_blank"><img src="assets/btn_ranking.svg" alt="Hall da Fama - Ranking Online" height="48" /></a>&nbsp;
-    <a href="https://meus-softwares-web.vercel.app/#seguranca" target="_blank"><img src="assets/btn_virustotal.svg" alt="VirusTotal 0/65+ Limpo" height="48" /></a>&nbsp;
+    <a href="https://www.virustotal.com/" target="_blank"><img src="assets/btn_virustotal.svg" alt="VirusTotal 0/65+ Limpo" height="48" /></a>&nbsp;
     <a href="https://discord.gg/y8xDm7F4Zt" target="_blank"><img src="assets/btn_discord.svg" alt="Comunidade Oficial Discord" height="48" /></a>
   </p>
 
-  <!-- Barra de Especificações -->
+  <!-- Barra de Especificações (apenas visual, sem clique) -->
   <p>
-    <img src="assets/specs_bar.svg" alt="ETS-2 & ATS 1.62+ | 35 Idiomas Steam | Hot-Reload ~0.5s | Windows 10/11 x64" width="768" />
+    <a><img src="assets/specs_bar.svg" alt="ETS-2 & ATS 1.62+ | 35 Idiomas Steam | Hot-Reload ~0.5s | Windows 10/11 x64" width="768" /></a>
   </p>
 </div>
 
@@ -122,7 +122,7 @@
 ## 🛠️ Tecnologias / Tech Stack
 
 <div align="center">
-  <img src="assets/stack_bar.svg" alt="Python | CustomTkinter | C++ FMOD | Supabase | Win32 API" width="664" />
+  <a><img src="assets/stack_bar.svg" alt="Python | CustomTkinter | C++ FMOD | Supabase | Win32 API" width="664" /></a>
 </div>
 
 <br />
