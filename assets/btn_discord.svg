@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="188" height="48" viewBox="0 0 188 48" fill="none">
+  <defs>
+    <linearGradient id="bgDisc" x1="0" y1="0" x2="188" y2="48" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0c1524"/>
+      <stop offset="100%" stop-color="#171936"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="186" height="46" rx="12" fill="url(#bgDisc)" stroke="#6366f1" stroke-opacity="0.65" stroke-width="1.4"/>
+  <circle cx="28" cy="24" r="13" fill="#5865F2" fill-opacity="0.22"/>
+  <g transform="translate(19, 16)">
+    <path d="M14.7 3.1C13.6 2.6 12.5 2.2 11.3 2C11.1 2.3 10.9 2.7 10.8 3C9.6 2.8 8.4 2.8 7.2 3C7.1 2.7 6.9 2.3 6.7 2C5.5 2.2 4.4 2.6 3.3 3.1C1.1 6.3 0.5 9.5 0.8 12.6C2.2 13.7 3.6 14.3 5 14.7C5.3 14.2 5.6 13.7 5.9 13.2C5.4 13 4.9 12.8 4.5 12.5C4.6 12.4 4.7 12.3 4.8 12.2C7.4 13.4 10.6 13.4 13.2 12.2C13.3 12.3 13.4 12.4 13.5 12.5C13.1 12.8 12.6 13 12.1 13.2C12.4 13.7 12.7 14.2 13 14.7C14.4 14.3 15.8 13.7 17.2 12.6C17.6 9 16.5 5.8 14.7 3.1ZM6.3 10.7C5.5 10.7 4.8 9.9 4.8 9C4.8 8.1 5.4 7.3 6.3 7.3C7.1 7.3 7.8 8.1 7.8 9C7.8 9.9 7.1 10.7 6.3 10.7ZM11.7 10.7C10.9 10.7 10.2 9.9 10.2 9C10.2 8.1 10.8 7.3 11.7 7.3C12.5 7.3 13.2 8.1 13.2 9C13.2 9.9 12.5 10.7 11.7 10.7Z" fill="#a5b4fc"/>
+  </g>
+  <text x="50" y="22" fill="#f8fafc" font-family="'Segoe UI', Inter, -apple-system, sans-serif" font-size="13" font-weight="700">Discord</text>
+  <text x="50" y="36" fill="#a5b4fc" font-family="'Segoe UI', Inter, -apple-system, sans-serif" font-size="10.5" font-weight="600">Comunidade Oficial</text>
+</svg>

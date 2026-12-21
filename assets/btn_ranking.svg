@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="188" height="48" viewBox="0 0 188 48" fill="none">
+  <defs>
+    <linearGradient id="bgRank" x1="0" y1="0" x2="188" y2="48" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0c1524"/>
+      <stop offset="100%" stop-color="#241b0b"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="186" height="46" rx="12" fill="url(#bgRank)" stroke="#f59e0b" stroke-opacity="0.55" stroke-width="1.4"/>
+  <circle cx="28" cy="24" r="13" fill="#f59e0b" fill-opacity="0.16"/>
+  <g transform="translate(19, 15)">
+    <path d="M5.5 3.5H12.5V8C12.5 10.1 10.95 11.7 9 11.7C7.05 11.7 5.5 10.1 5.5 8V3.5Z" stroke="#fbbf24" stroke-width="1.6" stroke-linejoin="round"/>
+    <path d="M5.5 5H3.2C3.2 7.2 4.1 8.6 5.5 8.8M12.5 5H14.8C14.8 7.2 13.9 8.6 12.5 8.8" stroke="#fbbf24" stroke-width="1.5" stroke-linecap="round"/>
+    <path d="M9 11.7V14.5M6.2 14.8H11.8" stroke="#fbbf24" stroke-width="1.6" stroke-linecap="round"/>
+  </g>
+  <text x="50" y="22" fill="#f8fafc" font-family="'Segoe UI', Inter, -apple-system, sans-serif" font-size="13" font-weight="700">Hall da Fama</text>
+  <text x="50" y="36" fill="#fcd34d" font-family="'Segoe UI', Inter, -apple-system, sans-serif" font-size="10.5" font-weight="600">Ranking Online</text>
+</svg>

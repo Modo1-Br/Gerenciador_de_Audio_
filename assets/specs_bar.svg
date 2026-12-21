@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="38" viewBox="0 0 768 38" fill="none">
+  <!-- Pill 1: ETS-2 & ATS -->
+  <rect x="2" y="3" width="180" height="32" rx="16" fill="#0f172a" stroke="#38bdf8" stroke-opacity="0.4" stroke-width="1.2"/>
+  <circle cx="20" cy="19" r="4.5" fill="#38bdf8"/>
+  <text x="33" y="23" fill="#e2e8f0" font-family="'Segoe UI', Inter, -apple-system, sans-serif" font-size="12" font-weight="600">ETS-2 &amp; ATS  1.62+</text>
+
+  <!-- Pill 2: 35 Idiomas -->
+  <rect x="194" y="3" width="178" height="32" rx="16" fill="#0f172a" stroke="#22d3ee" stroke-opacity="0.4" stroke-width="1.2"/>
+  <circle cx="212" cy="19" r="4.5" fill="#22d3ee"/>
+  <text x="225" y="23" fill="#e2e8f0" font-family="'Segoe UI', Inter, -apple-system, sans-serif" font-size="12" font-weight="600">35 Idiomas Steam</text>
+
+  <!-- Pill 3: Hot-Reload -->
+  <rect x="384" y="3" width="176" height="32" rx="16" fill="#0f172a" stroke="#fbbf24" stroke-opacity="0.4" stroke-width="1.2"/>
+  <circle cx="402" cy="19" r="4.5" fill="#fbbf24"/>
+  <text x="415" y="23" fill="#e2e8f0" font-family="'Segoe UI', Inter, -apple-system, sans-serif" font-size="12" font-weight="600">Hot-Reload ~0.5s</text>
+
+  <!-- Pill 4: Windows x64 -->
+  <rect x="572" y="3" width="194" height="32" rx="16" fill="#0f172a" stroke="#34d399" stroke-opacity="0.4" stroke-width="1.2"/>
+  <circle cx="590" cy="19" r="4.5" fill="#34d399"/>
+  <text x="603" y="23" fill="#e2e8f0" font-family="'Segoe UI', Inter, -apple-system, sans-serif" font-size="12" font-weight="600">Windows 10 / 11 (x64)</text>
+</svg>
