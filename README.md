@@ -67,22 +67,18 @@
 <table>
   <tr>
     <td align="center" width="50%">
-      <img src="Gerenciador_2.png" alt="Seleção de Áudio, Custom .bank e Prévia" width="100%" /><br />
-      <sub><b>🎛️ Seleção de Áudio &amp; Prévia ao Vivo</b> / <i>Live Audio Selection &amp; Preview</i></sub>
+      <img src="Gerenciador_2.png" alt="Gerenciador de Áudio - Interface 2" width="100%" />
     </td>
     <td align="center" width="50%">
-      <img src="Gerenciador_3.png" alt="Volumes FMOD em Tempo Real" width="100%" /><br />
-      <sub><b>⚡ Volumes FMOD em Tempo Real</b> / <i>Real-Time FMOD Mixer</i></sub>
+      <img src="Gerenciador_3.png" alt="Gerenciador de Áudio - Interface 3" width="100%" />
     </td>
   </tr>
   <tr>
     <td align="center" width="50%">
-      <img src="Gerenciador_4.png" alt="Volumes Locais e Perfis" width="100%" /><br />
-      <sub><b>🎚️ Volumes Locais &amp; Perfis</b> / <i>Local Profile Volumes</i></sub>
+      <img src="Gerenciador_4.png" alt="Gerenciador de Áudio - Interface 4" width="100%" />
     </td>
     <td align="center" width="50%">
-      <img src="Gerenciador_5.png" alt="35 Idiomas e Personalização" width="100%" /><br />
-      <sub><b>🌐 35 Idiomas &amp; Escala de Tela</b> / <i>35 Languages &amp; Scaling</i></sub>
+      <img src="Gerenciador_5.png" alt="Gerenciador de Áudio - Interface 5" width="100%" />
     </td>
   </tr>
 </table>
